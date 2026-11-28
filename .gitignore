@@ -1,0 +1,12 @@
+# 영상·음원·이미지 원본은 저장소에 올리지 않아요 (Google Drive 등에 보관)
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.m4a
+shorts/*/images/*
+!shorts/*/images/README.md
+shorts/*/audio/*
+!shorts/*/audio/README.md
+shorts/*/output/
+__pycache__/

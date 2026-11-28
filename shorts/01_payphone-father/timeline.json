@@ -1,0 +1,203 @@
+{
+  "title": "공중전화의 아버지",
+  "size": [
+    1080,
+    1920
+  ],
+  "fps": 30,
+  "duration": 50,
+  "shots": [
+    {
+      "id": 1,
+      "start": 0,
+      "end": 3,
+      "image": "images/01.png",
+      "motion": "zoom_in_fast",
+      "fade_in": 0.4,
+      "fade_out": 0,
+      "label": "① 밤 9시 시골 공중전화 부스, 동전 넣는 떨리는 손"
+    },
+    {
+      "id": 2,
+      "start": 3,
+      "end": 8,
+      "image": "images/02.png",
+      "motion": "pan_right",
+      "fade_in": 0.3,
+      "fade_out": 0,
+      "label": "② 야근 중인 아들, 책상 위 진동하는 휴대폰"
+    },
+    {
+      "id": 3,
+      "start": 8,
+      "end": 12,
+      "image": "images/03.png",
+      "motion": "zoom_in",
+      "fade_in": 0,
+      "fade_out": 0.3,
+      "label": "② 휴대폰 화면 '모르는 번호', 뒤집는 손"
+    },
+    {
+      "id": 4,
+      "start": 12,
+      "end": 18,
+      "image": "images/04.png",
+      "motion": "zoom_out",
+      "fade_in": 0.3,
+      "fade_out": 0,
+      "label": "③ 부스 안 아버지, 신호음만 듣는 옆모습"
+    },
+    {
+      "id": 5,
+      "start": 18,
+      "end": 25,
+      "image": "images/05.png",
+      "motion": "zoom_in",
+      "fade_in": 0,
+      "fade_out": 0.3,
+      "label": "③ 수화기를 감싸고 속삭이는 아버지 (입은 수화기에 가려짐)"
+    },
+    {
+      "id": 6,
+      "start": 25,
+      "end": 30,
+      "image": "images/06.png",
+      "motion": "zoom_in_fast",
+      "fade_in": 0.2,
+      "fade_out": 0,
+      "label": "④ 짜증 내며 전화를 받는 아들 (뒷모습/옆모습)"
+    },
+    {
+      "id": 7,
+      "start": 30,
+      "end": 40,
+      "image": "images/07.png",
+      "motion": "zoom_in_slow",
+      "fade_in": 0,
+      "fade_out": 0.5,
+      "label": "④ 굳어버린 아들의 얼굴, 뒤로 꺼진 사무실"
+    },
+    {
+      "id": 8,
+      "start": 40,
+      "end": 44,
+      "image": "images/08.png",
+      "motion": "pan_left",
+      "fade_in": 0.5,
+      "fade_out": 0,
+      "label": "⑤ 병원 침대, 동전 지갑을 꼭 쥔 아버지의 손"
+    },
+    {
+      "id": 9,
+      "start": 44,
+      "end": 50,
+      "image": "images/09.png",
+      "motion": "zoom_in_slow",
+      "fade_in": 0,
+      "fade_out": 1.0,
+      "label": "⑤ 쪽지 클로즈업 (글씨는 자막으로 얹음: '아들 목소리 듣는 값')"
+    }
+  ],
+  "lines": [
+    {
+      "start": 0.3,
+      "end": 3.0,
+      "style": "caption",
+      "text": "아들은 3년 동안\\N아버지 번호를 차단했다"
+    },
+    {
+      "start": 3.4,
+      "end": 5.2,
+      "style": "caption",
+      "text": "매일 밤 9시"
+    },
+    {
+      "start": 5.5,
+      "end": 10.5,
+      "style": "thought",
+      "speaker": "아들",
+      "text": "또 그 번호. 매일 밤 9시.",
+      "audio": "audio/01_son_thought.wav"
+    },
+    {
+      "start": 13.0,
+      "end": 17.5,
+      "style": "sfx",
+      "text": "뚜르르… 뚜르르…"
+    },
+    {
+      "start": 18.8,
+      "end": 21.5,
+      "style": "dialogue",
+      "speaker": "아버지",
+      "text": "밥은… 먹었냐.",
+      "audio": "audio/02_father_1.wav"
+    },
+    {
+      "start": 22.0,
+      "end": 24.6,
+      "style": "dialogue",
+      "speaker": "아버지",
+      "text": "그거면 됐다.",
+      "audio": "audio/03_father_2.wav"
+    },
+    {
+      "start": 26.0,
+      "end": 28.5,
+      "style": "dialogue",
+      "speaker": "아들",
+      "text": "누구세요!",
+      "audio": "audio/04_son_angry.wav"
+    },
+    {
+      "start": 31.0,
+      "end": 35.5,
+      "style": "phone",
+      "speaker": "간호사",
+      "text": "이 번호로 매일 전화하시던\\N할아버님이…",
+      "audio": "audio/05_nurse_1.wav"
+    },
+    {
+      "start": 36.0,
+      "end": 39.5,
+      "style": "phone",
+      "speaker": "간호사",
+      "text": "쓰러지셨어요.",
+      "audio": "audio/06_nurse_2.wav"
+    },
+    {
+      "start": 44.6,
+      "end": 49.8,
+      "style": "note",
+      "text": "아들 목소리 듣는 값"
+    },
+    {
+      "start": 46.4,
+      "end": 49.8,
+      "style": "ending",
+      "text": "차단할 수 있는 건\\N번호뿐이었다"
+    }
+  ],
+  "sfx": [
+    {
+      "start": 0.6,
+      "file": "audio/sfx_coin.wav",
+      "volume": 0.9
+    },
+    {
+      "start": 3.2,
+      "file": "audio/sfx_vibrate.wav",
+      "volume": 0.8
+    },
+    {
+      "start": 12.8,
+      "file": "audio/sfx_ringback.wav",
+      "volume": 0.6
+    }
+  ],
+  "bgm": {
+    "file": "audio/bgm.mp3",
+    "volume": 0.22,
+    "fade_out": 3
+  }
+}
